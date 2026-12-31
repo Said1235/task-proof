@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+testpaths = ["tests/direct"]
+pythonpath = ["."]
+filterwarnings = ["error::RuntimeWarning"]
+markers = ["integration: needs a GenLayer network with consensus"]
